@@ -10,8 +10,9 @@ Route::get('/', function () {
 })->name('login');
 
 // Login
-Route::get('/login', [AuthController::class, 'showLoginForm'])->name('login');
+Route::get('/', [AuthController::class, 'showLoginForm'])->name('login');
 Route::post('/login', [AuthController::class, 'login'])->name('login.process');
+Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
 
 
 // --- GRUP RUTE ADMIN ---
